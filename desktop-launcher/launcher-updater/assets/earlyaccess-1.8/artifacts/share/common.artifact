@@ -18,7 +18,7 @@ function build_shared() {
     (cd "$BUILD_CWD" ; ./gradlew build) || exit 1
     from-cwd build/Installations
     from-assets base/share/common
-    from-assets ../user/config
+    from-assets ../user/config/earlyaccess-1.8
 }
 
 # Call build

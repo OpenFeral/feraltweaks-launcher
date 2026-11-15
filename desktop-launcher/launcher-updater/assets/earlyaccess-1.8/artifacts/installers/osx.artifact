@@ -28,7 +28,9 @@ function build_installer() {
     
     # Installer data
     from-target shareddata common installerdata
-    rm -v installerdata/server.json || exit 1
+    if [ -f installerdata/server.json ]; then
+        rm -v installerdata/server.json || exit 1
+    fi
 
     # Copy system binaries
     if [ -d "installerdata/osx" ]; then rm -rf installerdata/osx ; fi
