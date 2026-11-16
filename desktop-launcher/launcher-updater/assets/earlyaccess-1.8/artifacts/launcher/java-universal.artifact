@@ -25,6 +25,8 @@ function build_launcher() {
     # Set permissions
     chmod +x -v "$BUILD_TARGET/launcher.sh" || exit 1
     chmod +x -v "$BUILD_TARGET/launcher-logged.sh" || exit 1
+    chmod +x -v "$BUILD_TARGET/launcher.command" || exit 1
+    chmod +x -v "$BUILD_TARGET/launcher-logged.command" || exit 1
 }
 
 # Call build
